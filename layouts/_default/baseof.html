@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}CTP University{{ else }}{{ .Title }} — CTP University{{ end }}</title>
+<link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<p class="brand">CTP <span>UNIVERSITY</span></p>
+<p class="tagline">The learning home of Conscious Translational Physics.</p>
+<nav class="main" aria-label="Main">
+<a href="/">Home</a><a href="/courses/">Courses &amp; Paths</a><a href="/library/">Reading Library</a><a href="/about/">About</a>
+</nav></div></header>
+<main><div class="wrap">
+{{ block "main" . }}{{ end }}
+</div></main>
+<footer class="site"><div class="wrap">
+<p>CTP University is part of the CTPVerse, a network of sites built around Conscious Translational Physics (CTP).</p>
+<p>Contact: <a href="mailto:info@ctp-energy.com">info@ctp-energy.com</a></p>
+</div></footer>
+</body>
+</html>

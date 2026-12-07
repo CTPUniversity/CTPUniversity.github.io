@@ -1,0 +1,31 @@
+{{ define "main" }}
+<section class="hero">
+<h1>CTP University</h1>
+<p class="lede">The learning home of Conscious Translational Physics — the science discovered by Drazen Premate and continued by his successor, Resofactor.</p>
+<div class="hero-rotator" id="hero-rotator" role="region" aria-label="Featured at CTP University">
+<div class="hero-slides">
+<article class="hero-slide is-active" data-slide>
+<h2>Learn Conscious Translational Physics</h2>
+<p>CTP is the science of the non-physical: consciousness, energy, and the C-domain. CTP University teaches it as a structured curriculum, from first principles to the frontiers of the field.</p>
+<p><a href="/about/">About the University</a></p>
+</article>
+<article class="hero-slide" data-slide>
+<h2>The CTPSci Curriculum Framework</h2>
+<p>119 course titles across three phases — Phase I foundational studies, Phase II advanced studies, Phase III future studies. <strong>The courses are to come later</strong>, as the full curriculum is developed as an entire system.</p>
+<p><a href="/courses/">Browse the framework</a></p>
+</article>
+<article class="hero-slide" data-slide>
+<h2>The Reading Library</h2>
+<p>The foundational CTP texts behind the courses: the Phase I source material and the CTPSci knowledge base, published under a Creative Commons Attribution-NonCommercial 4.0 license.</p>
+<p><a href="/library/">Open the library</a></p>
+</article>
+</div>
+<button class="hero-arrow hero-prev" type="button" aria-label="Previous slide">&#8249;</button>
+<button class="hero-arrow hero-next" type="button" aria-label="Next slide">&#8250;</button>
+</div>
+</section>
+{{ .Content }}
+<h2>Start here</h2>
+<p><a href="/courses/">Curriculum framework (Phase I&ndash;III)</a> &middot; <a href="/library/">Reading Library</a></p>
+<script src="/js/rotator.js"></script>
+{{ end }}
