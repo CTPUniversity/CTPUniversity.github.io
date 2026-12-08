@@ -7,7 +7,7 @@ group: "investors"
 ---
 
 <p align="center">
-  <img src="https://github.com/ctp-eos/ctp-sci/raw/main/investors/images/x-files-intro-ufo.png" width="1000px" alt="CTP UFO Image"/>
+  <img loading="lazy" src="https://github.com/ctp-eos/ctp-sci/raw/main/investors/images/x-files-intro-ufo.png" width="1000px" alt="CTP UFO Image"/>
 </p>
 
 

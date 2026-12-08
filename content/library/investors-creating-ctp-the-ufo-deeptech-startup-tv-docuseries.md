@@ -64,7 +64,7 @@ As of **May 2025**, CTP Energy is in the **early stages of development**, focusi
 ---
 
 <p align="center">
-  <img src="https://github.com/ctp-eos/ctp-sci/raw/main/investors/images/CTP-the-deeptech-startup-behind-the-phenomena.png" width="1000px" alt="CTP Deeptech Startup"/>
+  <img loading="lazy" src="https://github.com/ctp-eos/ctp-sci/raw/main/investors/images/CTP-the-deeptech-startup-behind-the-phenomena.png" width="1000px" alt="CTP Deeptech Startup"/>
 </p>
 
 ---
@@ -124,7 +124,7 @@ CTP Energy's show idea is more scalable, more monetizable, and more culturally d
 
 
 <p align="center">
-  <img src="https://github.com/ctp-eos/ctp-sci/blob/main/investors/ctp-work-hanger-2.png" width="1000px" alt="CTP Deeptech Startup"/>
+  <img loading="lazy" src="https://github.com/ctp-eos/ctp-sci/blob/main/investors/ctp-work-hanger-2.png" width="1000px" alt="CTP Deeptech Startup"/>
 </p>
 
 ---

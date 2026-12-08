@@ -27,8 +27,11 @@ body {
   font-size: 17px;
   line-height: 1.6;
 }
-a { color: var(--teal); }
+a { color: var(--teal); overflow-wrap: anywhere; }
 a:hover { color: #8fe3dc; }
+/* Mobile load speed: images scale to the column instead of overflowing it,
+   and long URLs wrap instead of pushing the page wide. */
+img { max-width: 100%; height: auto; }
 header.site {
   background: linear-gradient(180deg, #0d1326, #0a0e1a);
   border-bottom: 1px solid var(--line);

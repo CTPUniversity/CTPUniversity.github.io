@@ -1,16 +1,16 @@
 # CTP University — Hugo site (GitHub Pages)
 
 Hugo scaffold for CTP University, built from the real content of the
-[CTPUniversity](https://github.com/CTPUniversity) GitHub organization:
+[ctp-university](https://github.com/ctp-university) GitHub organization:
 `ctpsci-courses` (CTPSci curriculum framework — catalog + Phase I source texts) and `ctp-sci` (the CTPSci
 knowledge base, CC BY-NC 4.0).
 
-**Repo (created Dec 7, 2026, on Resofactor's approval):**
-`CTPUniversity/CTPUniversity.github.io` → https://ctpuniversity.github.io/
+**Repo (created Dec 7, 2026, on Resofactor's approval; moved to the hyphenated org Dec 7, 2026, on his "i want hyphenated version"):**
+`ctp-university/ctp-university.github.io` → https://ctp-university.github.io/
 
 ## What is in place (Dec 7, 2026)
 
-- Repo `CTPUniversity/CTPUniversity.github.io` created and live on GitHub Pages.
+- Repo `ctp-university/ctp-university.github.io` created and live on GitHub Pages (moved from `CTPUniversity/CTPUniversity.github.io`, Dec 7, 2026).
 - Homepage hero with a 3-slide rotator banner (left/right arrows, wrap-around, 5s auto-rotation restarting on manual click) — CTP content only.
 - `hugo.toml` — baseURL, title, Goldmark unsafe (raw HTML in content passes through).
 - `content/` — home, about, `courses/` (8 Phase I framework source texts + catalog index — the courses themselves come later),

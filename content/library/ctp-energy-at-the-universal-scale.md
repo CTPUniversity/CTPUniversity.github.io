@@ -36,7 +36,7 @@ Based on observational data from WMAP, Planck, and Type Ia supernova surveys, th
 - **0.4% Stars, Planets, Dust (ordinary matter)**
 
 <div align="center">
-  <img src="https://github.com/ctp-eos/ctp-sci/blob/main/images/ctp-cosmological-reality-model.png?raw=true" alt="CTP Cosmological Reality Model" width="600"/>
+  <img loading="lazy" src="https://github.com/ctp-eos/ctp-sci/blob/main/images/ctp-cosmological-reality-model.png?raw=true" alt="CTP Cosmological Reality Model" width="600"/>
 </div>
 
 Yet despite knowing these proportions, modern science has **no direct empirical understanding** of the two dominant components.
