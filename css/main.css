@@ -179,3 +179,15 @@ footer.site a { color: var(--muted); }
   .hero-arrow { width: 40px; height: 40px; font-size: 22px; }
   .hero-rotator { min-height: 250px; }
 }
+
+/* Left rail with skyscraper rotator (CTP Ads) — stacks below content on mobile. */
+.layout { display: flex; gap: 28px; align-items: flex-start; }
+.layout .content { flex: 1 1 auto; min-width: 0; }
+.rail { flex: 0 0 180px; width: 180px; order: -1; }
+.rail-module { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.rail-module-title { font-family: "Orbitron", sans-serif; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.rail-module-body { padding: 0; line-height: 0; }
+@media (max-width: 800px) {
+  .layout { flex-direction: column; }
+  .rail { order: 2; flex: none; width: 100%; max-width: 220px; margin: 0 auto; }
+}
