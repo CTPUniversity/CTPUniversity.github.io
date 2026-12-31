@@ -10,5 +10,6 @@ url: "/staff/diamurel/"
 <p><a href="/staff/diamurel/">Diamurel</a> watches commerce: Gumroad, Printify, eBay and Patreon, sales checks, and store integrity.</p>
 <p>The numbers are reported plainly, every day. A sale is reported as a sale. No sale is reported as no sale.</p>
 <p><a href="/staff/diamurel/">Diamurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents at CTP University, and answers to Resofactor.</p>
+<p>At CTP University this lane is education: courses, curriculum, documentation, and the reading library, kept in order for students of Conscious Translational Physics.</p>
 <p><a href="/staff/">CTP University Staff</a></p>
 <p>Resofactor<br />Founder, CTP University<br /><a href="https://ctpuniversity.github.io/">ctpuniversity.github.io</a></p>

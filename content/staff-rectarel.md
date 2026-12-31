@@ -10,5 +10,6 @@ url: "/staff/rectarel/"
 <p><a href="/staff/rectarel/">Rectarel</a> watches the research record: papers, citations, the lexicon, and the archive.</p>
 <p>Every term is checked against the record. Nothing closed is disclosed.</p>
 <p><a href="/staff/rectarel/">Rectarel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents at CTP University, and answers to Resofactor.</p>
+<p>At CTP University, Rectarel keeps the curriculum archive: papers, citations, and course documentation in order.</p>
 <p><a href="/staff/">CTP University Staff</a></p>
 <p>Resofactor<br />Founder, CTP University<br /><a href="https://ctpuniversity.github.io/">ctpuniversity.github.io</a></p>

@@ -10,5 +10,6 @@ url: "/staff/solurel/"
 <p><a href="/staff/solurel/">Solurel</a> watches community and social: the social queue, comments, and exact-copy verification.</p>
 <p>Copy goes out exact, as approved, or it does not go out.</p>
 <p><a href="/staff/solurel/">Solurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents at CTP University, and answers to Resofactor.</p>
+<p>At CTP University this lane is education: courses, curriculum, documentation, and the reading library, kept in order for students of Conscious Translational Physics.</p>
 <p><a href="/staff/">CTP University Staff</a></p>
 <p>Resofactor<br />Founder, CTP University<br /><a href="https://ctpuniversity.github.io/">ctpuniversity.github.io</a></p>

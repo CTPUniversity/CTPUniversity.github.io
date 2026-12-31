@@ -10,5 +10,6 @@ url: "/staff/onyxurel/"
 <p><a href="/staff/onyxurel/">Onyxurel</a> watches for leaks: personal details, identity separation, and anything private reaching a public page.</p>
 <p>Private stays private. Anything out of place is flagged before it ships.</p>
 <p><a href="/staff/onyxurel/">Onyxurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents at CTP University, and answers to Resofactor.</p>
+<p>At CTP University this lane is education: courses, curriculum, documentation, and the reading library, kept in order for students of Conscious Translational Physics.</p>
 <p><a href="/staff/">CTP University Staff</a></p>
 <p>Resofactor<br />Founder, CTP University<br /><a href="https://ctpuniversity.github.io/">ctpuniversity.github.io</a></p>
